@@ -23,7 +23,10 @@ A simple `sudo apt-get install php-imagick` unfortunately does not give you webp
 Again, you must:
 
 ### 1. Compile libwebp from source
+Instructions are [here](https://developers.google.com/speed/webp/docs/compiling). 
+In short, you need to:
 ```
+sudo apt-get install libjpeg-dev libpng-dev
 wget https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.0.0.tar.gz
 tar xvzf libwebp-1.0.0.tar.gz
 cd into the dir
@@ -45,6 +48,8 @@ cd into the dir
 sudo make
 sudo make install
 sudo ldconfig /usr/local/lib
+sudo identify -version   # to check if installed ok
+make check  # optional run in-depth check
 ```
 
 ### 3. Compile php-imagick from source
