@@ -18,7 +18,7 @@ sudo service apache2 restart
 Notes:
 - The php-pear contains *pecl*.
 - *php7.2-dev* provides *phpize*, which is needed by pecl. Use *php7.1-dev*, if you are on PHP 7.1
-- We do not do *pecl install gmagick* because the latest package is in beta, and pecl would not allow. You should however be able to do *pecl install gmagick-beta*, which should install the latest beta.
+- We do not simply do a `pecl install gmagick` because the latest package is in beta, and pecl would not allow. You should however be able to do *pecl install gmagick-beta*, which should install the latest beta.
 - If you are on *fpm*, remember to restart that as well (ie `sudo service php7.2-fpm restart`)
 
 ## Plesk
