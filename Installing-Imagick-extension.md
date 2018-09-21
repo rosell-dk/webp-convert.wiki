@@ -42,6 +42,8 @@ wget https://imagemagick.org/download/ImageMagick.tar.gz
 tar xvzf ImageMagick.tar.gz
 cd into the dir
 ./configure --with-webp=yes
+sudo make
+sudo make install
 sudo ldconfig /usr/local/lib
 ```
 
