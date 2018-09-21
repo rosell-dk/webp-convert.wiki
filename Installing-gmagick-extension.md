@@ -12,7 +12,7 @@ In Ubuntu 18.04, you will not have to do any special steps in order to compile w
 sudo apt-get update
 sudo apt-get install graphicsmagick gcc libgraphicsmagick1-dev php-pear php7.2-dev
 sudo pecl install gmagick-2.0.5RC1
-sudo echo "extension=gmagick.so" > /etc/php/7.2/apache2/php.ini
+sudo echo "extension=gmagick.so" >> /etc/php/7.2/apache2/php.ini
 sudo service apache2 restart
 ```
 
