@@ -5,7 +5,7 @@ https://github.com/rosell-dk/webp-convert/issues/37
 
 1. Find out which version of PHP you are using and the location of the relevant php.ini file. Both of these can be obtained with `phpinfo();`
 2. Find out which is the latest version of *gmagick* on pecl. https://pecl.php.net/package/gmagick
-3. Do the following - but use the info you got
+3. Do the following - but alter to use the info you just collected
 
 ```
 sudo apt-get update
