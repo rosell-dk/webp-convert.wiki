@@ -4,20 +4,6 @@ In order to get imagick with WebP on Ubuntu 16.04, you (currently) need to:
 2. [Compile imagemagick from source](https://www.imagemagick.org/script/install-source.php) (```./configure --with-webp=yes```)
 3. Compile php-imagick from source, phpize it and add ```extension=/path/to/imagick.so``` to php.ini
 
-## Ubuntu 18.04 (pecl)
-*The following does not give webp-support. Can anyone help?*
-First find out which version of PHP you are using and the location of the relevant *php.ini* file. Both of these can be obtained with `phpinfo();`. Next do the following (but alter to use the info you just collected):
-
-```
-sudo apt-get update
-sudo apt-get install imagemagick gcc libmagickwand-dev php-pear php7.2-dev
-sudo pecl install imagick
-sudo echo "extension=imagick.so" >> /etc/php/7.2/apache2/php.ini
-sudo service apache2 restart
-```
-Related:
-https://askubuntu.com/questions/769396/how-to-install-imagemagick-for-php7-on-ubuntu-16-04
-
 ## Ubuntu 18.04 (from source)
 A simple `sudo apt-get install php-imagick` unfortunately does not give you webp support
 Again, you must:
@@ -52,7 +38,21 @@ sudo identify -version   # to check if installed ok
 make check  # optional run in-depth check
 ```
 
-### 3. Compile php-imagick from source
+### 3a. Install extension with pecl
+First find out which version of PHP you are using and the location of the relevant *php.ini* file. Both of these can be obtained with `phpinfo();`. Next do the following (but alter to use the info you just collected):
+
+```
+sudo apt-get update
+sudo apt-get install imagemagick gcc libmagickwand-dev php-pear php7.2-dev
+sudo pecl install imagick
+sudo echo "extension=imagick.so" >> /etc/php/7.2/apache2/php.ini
+sudo service apache2 restart
+```
+Related:
+https://askubuntu.com/questions/769396/how-to-install-imagemagick-for-php7-on-ubuntu-16-04
+
+
+### 3b. Alternively to using pecl, compile php-imagick from source
 https://github.com/mkoppanen/imagick
 First find out which version of PHP you are using and the location of the relevant *php.ini* file. Both of these can be obtained with `phpinfo();`. Next do the following (but alter to use the info you just collected):
 
