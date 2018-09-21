@@ -22,7 +22,7 @@ https://askubuntu.com/questions/769396/how-to-install-imagemagick-for-php7-on-ub
 A simple `sudo apt-get install php-imagick` unfortunately does not give you webp support
 Again, you must:
 
-### Compile libwebp from source
+### 1. Compile libwebp from source
 ```
 wget https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.0.0.tar.gz
 tar xvzf libwebp-1.0.0.tar.gz
@@ -32,7 +32,7 @@ make
 sudo make install
 ```
 
-### Compile *imagemagick* from source, configured with *webp*
+### 2. Compile *imagemagick* from source, configured with *webp*
 See tutorial [here](https://linuxconfig.org/how-to-install-imagemagick-7-on-ubuntu-18-04-linux), but configure with *webp* (`./configure --with-webp=yes`)
 
 ```
@@ -45,7 +45,7 @@ cd into the dir
 sudo ldconfig /usr/local/lib
 ```
 
-### Compile php-imagick from source
+### 3. Compile php-imagick from source
 https://github.com/mkoppanen/imagick
 First find out which version of PHP you are using and the location of the relevant *php.ini* file. Both of these can be obtained with `phpinfo();`. Next do the following (but alter to use the info you just collected):
 
@@ -60,3 +60,4 @@ make install
 sudo echo "extension=imagick.so" > /etc/php/7.2/apache2/php.ini
 sudo service apache2 restart
 ```
+
