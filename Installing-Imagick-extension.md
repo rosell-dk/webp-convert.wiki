@@ -12,7 +12,7 @@ First find out which version of PHP you are using and the location of the releva
 sudo apt-get update
 sudo apt-get install imagemagick-6.q16 gcc libmagickwand-dev php-pear php7.2-dev
 sudo pecl install imagick
-sudo echo "extension=imagick.so" > /etc/php/7.2/apache2/php.ini
+sudo echo "extension=imagick.so" >> /etc/php/7.2/apache2/php.ini
 sudo service apache2 restart
 ```
 Related:
