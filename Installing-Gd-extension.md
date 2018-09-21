@@ -1,3 +1,10 @@
+## Ubuntu 18.04
+
+```
+sudo apt-get install php7.2-gd
+```
+
+## Ubuntu 16.04
 The official page with installation instructions is [available here](http://il1.php.net/manual/en/image.installation.php)
 
 In summary: 
@@ -7,3 +14,4 @@ To get WebP support for `gd` in PHP 5.5.0, PHP must be configured with the `--wi
 
 ## PHP >7.0.0
 PHP has to be configured with the `--with-webp-dir` flag
+
