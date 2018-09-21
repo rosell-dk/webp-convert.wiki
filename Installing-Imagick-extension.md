@@ -57,7 +57,7 @@ sudo /usr/bin/phpize7.2      # note: find you version of phpize with locate phpi
 ./configure
 make
 make install
-sudo echo "extension=imagick.so" > /etc/php/7.2/apache2/php.ini
+sudo echo "extension=imagick.so" >> /etc/php/7.2/apache2/php.ini
 sudo service apache2 restart
 ```
 
