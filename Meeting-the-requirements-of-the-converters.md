@@ -9,4 +9,5 @@ The converters have different server requirements.
 On shared hosts, there might be a control panel, where you can turn extensions on. Otherwise, try contacting the host. Some are actually helpful. Please share any relevant knowledge on this wiki :)
 
 ## If you can install stuff on your server
-There are install guides here on this wiki :)
+There are install guides here on this wiki (look in the sidebar at your right)
+
