@@ -1,5 +1,6 @@
 ## Ubuntu 18.04
 
+On Ubuntu 18.04, I did not have to do anything special to configure Gd for WebP support. The following worked right away:
 ```
 sudo apt-get install php7.2-gd
 ```
