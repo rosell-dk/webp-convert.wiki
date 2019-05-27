@@ -8,6 +8,17 @@ The converters have different server requirements.
 ## If you are on a shared host, 
 On shared hosts, there might be a control panel, where you can turn extensions on. Otherwise, try contacting the host. Some are actually helpful. Please share any relevant knowledge on this wiki :)
 
+### If you are on a reluctant host
+Some hosts have been reluctant to acknowledge that imagick has been compiled without webp support.
+To prove that to them, you can can add a file to your root, named "phpinfo.php", containing this
+```php
+<?php
+phpinfo();
+```
+Visiting phpinfo.php will show you a report of the server setup.
+
+There is a section called "imagick". In that section, there is a row called "ImageMagick supported formats". If "webp" is not on that list, well, then imagick has been compiled without webp support!
+
 ## If you can install stuff on your server
 There are install guides here on this wiki (look in the sidebar at your right)
 
