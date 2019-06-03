@@ -1,1 +1,1 @@
-Instructions are provided here: https://github.com/libvips/php-vips
+Instructions are provided here: https://github.com/libvips/php-vips-ext
