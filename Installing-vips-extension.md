@@ -5,7 +5,7 @@ Follow the instructions on the [vips library github page](https://github.com/lib
 ### Step 2: Install the vips extension
 
 ```
-pecl install vips
+sudo pecl install vips
 ```
 &ndash; And add the following to the relevant php.ini: 
 ```
