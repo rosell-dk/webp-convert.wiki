@@ -1,6 +1,8 @@
-First install the vips library. Instructions [here](https://github.com/libvips/libvips/)
+### Step 1: Install the vips library
+Follow the instructions on the [vips library github page](https://github.com/libvips/libvips/)
 
-Next, install the [vips extension](https://github.com/libvips/php-vips-ext):
+
+### Step 2: Install the vips extension
 
 ```
 pecl install vips
@@ -11,3 +13,6 @@ extension=vips
 ```
 
 (or `extension=vips.so` if you are in older PHP)
+
+The vips extension is btw [also on github](https://github.com/libvips/php-vips-ext):
+
