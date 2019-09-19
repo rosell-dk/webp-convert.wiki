@@ -8,4 +8,4 @@ Note that in order to get Imagick to convert to webp, Imagick must be compiled w
 
 The developer provided some installation guides on the wiki here: https://github.com/rosell-dk/webp-convert/wiki/Meeting-the-requirements-of-the-converters
 
-I hope you can manage to get one of these methods working. Not only will my site get faster and gain more google love. It will also take the strain of my server (your server). The WebP images will be approximately half the size of the originals so the bandwidth consumption will be approximately cut in half. It will be win-win, well, even win-win-win, as this will also benefit my visitors.
+I hope you can manage to get one of these methods working. Not only will my site get faster and gain more google love. It will also take some strain off my server (your server). The WebP images will be approximately half the size of the originals so the bandwidth consumption will be approximately cut in half. It will be win-win, well, even win-win-win, as this will also benefit my visitors.
