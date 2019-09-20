@@ -5,7 +5,7 @@ The converters have different server requirements.
 - *gmagick* requires the Gmagick extension, compiled with webp support
 - *cwebp* requires that the webserver is allowed to execute either the precompiled cwebp binary or a cwebp binary located in a typical system location
 
-You can use [this test script](https://github.com/rosell-dk/webp-convert/wiki/A-PHP-script-for-the-webhost) for seeing if your server meets the requirements of the methods and how their fails.
+You can use [this test script](https://github.com/rosell-dk/webp-convert/wiki/A-PHP-script-for-the-webhost) for seeing if your server meets the requirements of the various methods and how they fail.
 
 ## If you are on a shared host, 
 On shared hosts, there might be a control panel, where you can turn extensions on. Otherwise, try contacting the host. Some are actually helpful. Please share any relevant knowledge on this wiki :)
