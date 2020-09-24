@@ -5,7 +5,7 @@ In order to get imagick with WebP on Ubuntu 16.04, you (currently) need to:
 3. Compile php-imagick from source, phpize it and add ```extension=/path/to/imagick.so``` to php.ini
 
 ## Ubuntu 18.04 (from source)
-A simple `sudo apt-get install php-imagick` unfortunately does not give you webp support
+A simple `sudo apt-get install php-imagick` unfortunately does not give you webp support.
 Again, you must:
 
 ### 1. Compile libwebp from source
@@ -14,7 +14,7 @@ In short, you need to:
 ```
 sudo apt-get install libjpeg-dev libpng-dev
 wget https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.0.0.tar.gz
-tar xvzf libwebp-1.0.0.tar.gz
+tar xvzf libwebp-1.1.0.tar.gz
 cd into the dir
 ./configure
 make
