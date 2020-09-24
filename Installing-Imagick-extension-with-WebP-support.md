@@ -13,7 +13,7 @@ Instructions are [here](https://developers.google.com/speed/webp/docs/compiling)
 In short, you need to:
 ```
 sudo apt-get install libjpeg-dev libpng-dev
-wget https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.0.0.tar.gz
+wget https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.1.0.tar.gz
 tar xvzf libwebp-1.1.0.tar.gz
 cd into the dir
 ./configure
