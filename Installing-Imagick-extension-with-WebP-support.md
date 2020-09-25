@@ -37,6 +37,8 @@ sudo ldconfig /usr/local/lib
 sudo identify -version   # to check if installed ok
 make check  # optional run in-depth check
 ```
+Check it this way: `identify -list format |  grep WEBP`
+- It should print a line
 
 ### 3a. Install extension with pecl
 First find out which version of PHP you are using and the location of the relevant *php.ini* file. Both of these can be obtained with `phpinfo();`. Next do the following (but alter to use the info you just collected):
