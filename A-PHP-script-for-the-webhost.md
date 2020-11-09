@@ -18,7 +18,7 @@ To help the webhost getting webp conversions to work, save the following to ie `
 <body>
     <h1>Detecting available methods for converting webp images with PHP directly on the server</h1>
     <p>
-        If any of these works, it means you should be able to use the
+        If ANY of these works, it means you should be able to use the
         <a href="https://github.com/rosell-dk/webp-convert/">webp-convert</a> library for converting images to webp
         without resolving to cloud conversion.
     </p>
@@ -70,6 +70,19 @@ function getCwebpStatus()
     }
     try {
         $output = execCommand('cwebp -version');
+        return [true, 'Version: ' . (isset($output[0]) ? $output[0] : ' Not available')];
+    } catch (\Exception $e) {
+        return [false, $e->getMessage()];
+    }
+}
+
+function getFFMpegStatus()
+{
+    if (!function_exists('exec')) {
+        return [false, 'exec() is not enabled.'];
+    }
+    try {
+        $output = execCommand('ffmpeg -version');
         return [true, 'Version: ' . (isset($output[0]) ? $output[0] : ' Not available')];
     } catch (\Exception $e) {
         return [false, $e->getMessage()];
@@ -267,6 +280,7 @@ $tests = [
     ['Imagick extension', 'getImagickStatus', 'https://github.com/rosell-dk/webp-convert/wiki/Installing-Imagick-extension-with-WebP-support'],
     ['GraphicsMagick extension', 'getGraphicsMagickStatus', 'https://github.com/rosell-dk/webp-convert/wiki/Installing-GMagick-PHP-extension-with-WebP-support'],
     ['Executing imagemagick', 'getImageMagickStatus', ''],
+    ['Executing ffmpeg', 'getFFMpegStatus', ''],
     ['Gd extension', 'getGdStatus', 'https://github.com/rosell-dk/webp-convert/wiki/Installing-Gd-extension-with-WebP-support'],
 ];
 
