@@ -1,6 +1,13 @@
 See:
 https://github.com/rosell-dk/webp-convert/issues/37
 
+## MX-19.4
+I succeeded by simply doing the following after installing graphicsmagick, libwebp and libwebp-dev:
+```
+sudo apt install php-gmagick
+sudo service apache2 restart
+```
+
 ## Ubuntu 18.04, using *PECL*
 In Ubuntu 18.04, you will not have to do any special steps in order to compile with webp :)
 
