@@ -1,3 +1,10 @@
+## MX-19.4
+I succeeded by simply doing the following after installing imagemagick and libwebp:
+```
+sudo apt install php-imagick
+sudo service apache2 restart
+```
+
 ## Ubuntu 16.04
 In order to get imagick with WebP on Ubuntu 16.04, you (currently) need to:
 1. [Compile libwebp from source](https://developers.google.com/speed/webp/docs/compiling)
