@@ -7,6 +7,8 @@ I succeeded by simply doing the following after installing graphicsmagick, libwe
 sudo apt install php-gmagick
 sudo service apache2 restart
 ```
+Note: For some reason this disables the imagick extension. It seems they cannot both be installed at the same time.
+
 
 ## Ubuntu 18.04, using *PECL*
 In Ubuntu 18.04, you will not have to do any special steps in order to compile with webp :)
