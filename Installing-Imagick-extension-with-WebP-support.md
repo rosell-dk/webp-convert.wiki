@@ -1,5 +1,5 @@
 ## MX-19.4
-I succeeded by simply doing the following after installing imagemagick and libwebp:
+I succeeded by simply doing the following after installing imagemagick, libwebp and libwebp-dev:
 ```
 sudo apt install php-imagick
 sudo service apache2 restart
