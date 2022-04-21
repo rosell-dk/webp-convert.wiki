@@ -1,5 +1,15 @@
+
 ### Step 1: Install the vips library
-Follow the instructions on the [vips library github page](https://github.com/libvips/libvips/)
+
+The following should work:
+```
+sudo apt update
+sudo apt install php-dev libvips-dev libvips-tools vips
+sudo pecl install vips
+vips --version
+```
+
+Otherwise, follow the instructions on the [vips library github page](https://github.com/libvips/libvips/)
 
 Don't forget to install required packages before running `./configure`:
 ```
@@ -14,6 +24,11 @@ sudo pecl install vips
 &ndash; And add the following to the relevant php.ini: 
 ```
 extension=vips
+```
+
+If you don't have pear yet:
+```
+sudo apt install php-pear php7.4-dev phpize
 ```
 
 (or `extension=vips.so` if you are in older PHP)
